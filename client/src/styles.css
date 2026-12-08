@@ -4136,3 +4136,57 @@ img {
   .contact-form { padding: 24px 20px; }
 }
 .nav-links .admin-nav-login::after { display: none; }
+
+
+
+
+
+/* =========================================
+   NEW FOUNDATION NAVBAR LOGO
+========================================= */
+
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 0;
+  text-decoration: none;
+}
+
+.site-header .brand-logo {
+  display: block;
+  width: auto;
+  height: 76px;
+  max-width: 240px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 900px) {
+  .site-header .brand-logo {
+    height: 66px;
+    max-width: 210px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 600px) {
+  .site-header .brand-logo {
+    height: 60px;
+    max-width: 190px;
+  }
+}
+
+@media (max-width: 350px) {
+  .site-header .brand-logo {
+    height: 52px;
+    max-width: 165px;
+  }
+}
+
+
+

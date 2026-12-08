@@ -81,12 +81,16 @@ const fade = {
 
 function MissionCard({ mission }) {
 
+  const missionRoutes = {
+    education: "/missions/education",
+    "river-cleanliness": "/missions/cleanliness",
+    gaushala: "/missions/gaushala-seva",
+    "anna-seva": "/missions/anna-seva",
+    "helping-hand": "/missions/helping-hand",
+  };
+
   const destination =
-    mission.slug === "education"
-      ? "/missions/education"
-      : mission.slug === "gaushala"
-      ? "/gaushala"
-      : `/missions/${mission.slug}`;
+    missionRoutes[mission.slug] || `/missions/${mission.slug}`;
 
   return (
     <motion.article
@@ -185,7 +189,7 @@ function Home() {
         "Our hope is to help create an environment in which children are encouraged to ask questions, explore their interests and continue learning without feeling that their circumstances have already decided their future.",
       image:
         "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=85",
-      link: "/missions",
+      link: "/missions/education",
       button: "Explore Education Mission",
     },
     {
@@ -212,7 +216,7 @@ function Home() {
         "A cleaner river environment requires more than occasional attention. It grows from everyday responsibility, informed communities and a willingness to protect shared natural resources.",
       image:
         "https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?auto=format&fit=crop&w=1400&q=85",
-      link: "/missions",
+      link: "/missions/cleanliness",
       button: "Explore Environmental Mission",
     },
     {
@@ -239,8 +243,56 @@ function Home() {
         "For us, compassion should be visible in everyday care. The needs of every animal deserve thoughtful attention, and the responsibilities of a Gaushala should be taken seriously throughout the year.",
       image:
         "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1400&q=85",
-      link: "/gaushala",
+      link: "/missions/gaushala-seva",
       button: "Explore Gaushala and Animal Care",
+    },
+    {
+      "number": "04",
+      "eyebrow": "Anna Seva · Food and nourishment",
+      "title": "No one should have to face the day on an empty stomach.",
+      "description": "A nourishing meal can offer strength, comfort and hope. For children, older people and families experiencing hardship, access to food can be an everyday challenge that deserves thoughtful attention.",
+      "paragraphs": [
+        "Anna Seva reflects our belief that food assistance should be offered with kindness and respect. A child should be able to concentrate on learning, an elderly person should feel cared for, and a family facing financial difficulties should not feel ashamed to seek support.",
+        "The Foundation hopes to develop food-service activities based on actual community needs. Wherever resources and suitable arrangements permit, this may include nutritious meals, essential food supplies and community participation in responsible distribution.",
+        "Food service requires careful planning. We aim to give importance to freshness, safe preparation and storage, cleanliness, orderly distribution, reducing unnecessary food waste and maintaining transparent records of support."
+      ],
+      "priorities": [
+        "Nutritious and wholesome meals",
+        "Food assistance for vulnerable families",
+        "Support for children and senior citizens",
+        "Community food-service initiatives",
+        "Hygienic preparation and safe distribution",
+        "Reducing unnecessary food waste",
+        "Respectful service and transparent use of resources"
+      ],
+      "closing": "Anna Seva is about more than offering food. It is about recognising that every person deserves nourishment, dignity and a sense of belonging.",
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+      "link": "/missions/anna-seva",
+      "button": "Explore Anna Seva"
+    },
+    {
+      "number": "05",
+      "eyebrow": "Helping Hand · Humanity and community support",
+      "title": "A little kindness can remind someone that they are not alone.",
+      "description": "Every community has people facing difficulties that are not always visible. A child without learning materials, a family struggling to meet essential needs or an older person living in isolation may benefit from thoughtful support.",
+      "paragraphs": [
+        "Helping Hand expresses our belief that serving humanity begins with listening, understanding and responding to genuine needs without judgement. Assistance should strengthen a person’s dignity rather than make them feel dependent or overlooked.",
+        "The Foundation hopes to explore responsible community initiatives for vulnerable families, children, women and senior citizens. Depending on available resources and appropriate arrangements, support may include essential supplies, educational materials, awareness and connections with suitable welfare resources.",
+        "We want volunteers, community groups and responsible organisations to work together in ways that respect privacy, safety and individual circumstances. Activities should be planned carefully, particularly when they involve children or other vulnerable people."
+      ],
+      "priorities": [
+        "Food, clothing and essential supplies",
+        "Educational support for children",
+        "Women empowerment and skill development",
+        "Assistance for vulnerable families",
+        "Care and companionship for senior citizens",
+        "Child welfare and safeguarding",
+        "Community volunteering and responsible partnerships"
+      ],
+      "closing": "Helping Hand represents a continuing commitment to compassion and shared responsibility. Every genuine effort, however small, can help create a more caring and supportive community.",
+      "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=85",
+      "link": "/missions/helping-hand",
+      "button": "Explore Helping Hand"
     },
   ];
 
@@ -365,7 +417,7 @@ function Home() {
     {
       question: "What are the Foundation's main areas of work?",
       answer:
-        "Our three central missions are education, cleanliness and environmental responsibility relating to the Ganga and Yamuna, and Gaushala and animal welfare. The Trust Deed also describes other charitable objectives.",
+        "Our five central missions are Education for All, Clean Ganga and Yamuna, Gaushala Seva, Anna Seva and Helping Hand. The Trust Deed also describes other charitable objectives.",
     },
     {
       question: "Does the Foundation have a Gaushala?",
@@ -667,7 +719,7 @@ function Home() {
 
 
       {/* ==================================================
-          5. OUR THREE CENTRAL MISSIONS
+          5. OUR FIVE CENTRAL MISSIONS
       ================================================== */}
 
       <section className="section home-missions-overview">
@@ -678,15 +730,16 @@ function Home() {
               <span className="eyebrow">Our central commitments</span>
 
               <h2 className="editorial-heading">
-                Three missions. One purpose.
+                Five missions. One purpose.
               </h2>
             </div>
 
             <p>
-              Our main missions focus on education, the cleanliness
-              of the Ganga and Yamuna, and Gaushala and animal
-              welfare. Each represents an important part of the
-              Foundation's broader charitable vision.
+              Our five missions focus on education, the cleanliness
+              of the Ganga and Yamuna, Gaushala and animal welfare,
+              food and nourishment through Anna Seva, and community
+              welfare through Helping Hand. Each represents an
+              important part of the Foundation's charitable vision.
             </p>
           </div>
 
@@ -851,7 +904,7 @@ function Home() {
             </span>
 
             <h2 className="editorial-heading">
-              Our commitment to society extends beyond three missions.
+              Our commitment to society extends beyond five missions.
             </h2>
 
             <p>
@@ -1589,7 +1642,7 @@ function MissionsPage() {
     <DestinationPage
       eyebrow="What We Stand For"
       title="Our missions. Our responsibility."
-      description="Explore the three central causes that guide the Foundation's charitable vision: education, river cleanliness and animal welfare."
+      description="Explore the five central causes that guide the Foundation's charitable vision: education, river cleanliness, animal welfare, food assistance and community support."
     >
       <div className="mission-grid">
         {missions.map((mission) => (

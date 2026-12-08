@@ -205,31 +205,21 @@ export function Header() {
       <div className="container nav-wrap">
 
 
-        {/* FOUNDATION LOGO */}
+       
+{/* FOUNDATION LOGO */}
 
-        <Link
-          to="/"
-          className="brand"
-          onClick={closeMenu}
-        >
+<Link
+  to="/"
+  className="brand"
+  onClick={closeMenu}
+>
+  <img
+    src="/images/nayi-soch-foundation-logo.png"
+    alt="Nayi Soch Ki Nayi Udaan Foundation"
+    className="brand-logo"
+  />
+</Link>
 
-          <span className="brand-mark">
-            <Leaf size={25} />
-          </span>
-
-          <span className="brand-text">
-
-            <b>
-              Nayi Soch Ki Nayi Udaan
-            </b>
-
-            <small>
-              FOUNDATION
-            </small>
-
-          </span>
-
-        </Link>
 
 
         {/* MOBILE HAMBURGER BUTTON */}
@@ -775,6 +765,14 @@ export function MissionIcon({ slug }) {
 
   if (slug === 'river-cleanliness') {
     return <Droplets />
+  }
+
+  if (slug === 'anna-seva') {
+    return <Soup />
+  }
+
+  if (slug === 'helping-hand') {
+    return <HeartHandshake />
   }
 
   return <PawPrint />

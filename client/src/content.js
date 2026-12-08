@@ -74,7 +74,7 @@ export const missions = [
     slug: 'gaushala', number: '03', title: 'Gaushala and Animal Welfare',
     subtitle: 'Compassion in Action. Care for Every Life.',
     intro: 'Care for animals is a responsibility that calls for patience, knowledge and daily attention. The Foundation has stated that the Gaushala is owned by the trust and aims to support the welfare, protection and responsible care of cows. This page explains the standards and areas of care the Foundation wants to uphold. Specific details about the site, animal population, facilities and veterinary arrangements will be published only after they have been checked.',
-    image: 'https://images.unsplash.com/photo-1516467508483-a7212f?auto=format&fit=crop&w=1400&q=85',
+    image: 'https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1400&q=85',
     why: 'Animals depend on people for safe shelter, suitable food, clean water and timely medical attention in many care settings. Compassion is not only an emotion; it is reflected in the condition of the shelter, the quality of daily care, the attention given to an injured animal and the way resources are managed. A responsible Gaushala must consider animal welfare every day, not only when visitors or donors are present.',
     vision: 'Our vision is a caring and well-managed environment where cows receive suitable nutrition, clean drinking water, safe resting areas and veterinary attention when needed. We also want to encourage respect for animals and greater awareness of humane treatment, responsible ownership and prevention of cruelty.',
     approach: 'The Foundation states that it owns an existing Gaushala. The Trust Deed includes broad charitable and animal-related welfare objects, while the actual ownership, operational responsibility and facility details should be supported by the relevant records. The areas below describe the care priorities the Foundation aims to maintain; they should not be read as a verified inventory of current facilities or services.',
@@ -96,6 +96,100 @@ export const missions = [
     participate: ['Support announced fodder or essential-supply requirements through verified channels', 'Offer professional veterinary or animal-care expertise where appropriate', 'Volunteer for approved, supervised tasks after checking safety guidance', 'Help share awareness about humane treatment and responsible animal care'],
     commitment: 'The Foundation has not supplied a verified Gaushala address, current animal count, facility inventory or veterinary schedule for publication. We will not invent these details or publish estimated figures. Please use only official, verified contribution instructions.',
     cta: 'Help Us Care for Our Cows'
+  },
+  {
+    "slug": "anna-seva",
+    "number": "04",
+    "title": "Anna Seva",
+    "subtitle": "A Little Food. A Lot of Hope.",
+    "intro": "Food is a basic human need, yet many people face difficulties arranging a nourishing meal. Through Anna Seva, the Foundation aims to promote responsible food assistance for vulnerable families, children and senior citizens, with attention to nutrition, hygiene and dignity.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "why": "Hunger can affect a person’s health, energy and ability to learn or work. Thoughtful food assistance can offer relief while respecting the dignity of the people receiving it.",
+    "vision": "We hope to encourage communities to work together so that nutritious food and compassionate assistance are more accessible to people facing hardship.",
+    "approach": "Food assistance would be planned according to genuine need, available resources, hygiene requirements and safe distribution arrangements.",
+    "areas": [
+      [
+        "Nutritious meals",
+        "Encourage access to wholesome, safely prepared food."
+      ],
+      [
+        "Support for vulnerable families",
+        "Explore food assistance for households facing financial hardship."
+      ],
+      [
+        "Children and senior citizens",
+        "Recognise the nutritional needs of children and older people."
+      ],
+      [
+        "Community food service",
+        "Encourage responsible volunteer participation and respectful distribution."
+      ],
+      [
+        "Food hygiene and waste reduction",
+        "Plan safe handling, suitable storage and responsible use of food."
+      ]
+    ],
+    "outcomes": [
+      "Improved access to nourishing food where assistance is arranged",
+      "Greater community participation in responsible food service",
+      "Respectful distribution and transparent records"
+    ],
+    "participate": [
+      "Volunteer for announced food-service activities",
+      "Support verified food and supply requirements",
+      "Help with responsible planning and distribution"
+    ],
+    "commitment": "Programme details and results will be shared only after they have been verified.",
+    "cta": "Support Anna Seva"
+  },
+  {
+    "slug": "helping-hand",
+    "number": "05",
+    "title": "Helping Hand",
+    "subtitle": "Compassion in Action. Dignity for Everyone.",
+    "intro": "A little support can bring hope to someone facing difficult circumstances. Through Helping Hand, the Foundation seeks to support vulnerable families, children, women and senior citizens through essential assistance, learning resources, awareness and community participation, with compassion and respect.",
+    "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=85",
+    "why": "People facing financial hardship, isolation or limited access to essential resources may need different forms of assistance. Listening without judgement helps identify support that respects individual needs.",
+    "vision": "We hope to contribute to communities where people feel valued, supported and able to access opportunities with dignity.",
+    "approach": "Support would be planned around genuine needs, available resources, safeguarding, responsible partnerships and appropriate documentation.",
+    "areas": [
+      [
+        "Food and essential supplies",
+        "Explore appropriate assistance for vulnerable individuals and families."
+      ],
+      [
+        "Support for children",
+        "Encourage access to educational resources and safe learning opportunities."
+      ],
+      [
+        "Women empowerment",
+        "Support awareness, education and practical skills."
+      ],
+      [
+        "Vulnerable families",
+        "Explore community assistance and connections with available welfare resources."
+      ],
+      [
+        "Senior citizen welfare",
+        "Promote companionship, respect and essential support."
+      ],
+      [
+        "Child welfare and protection",
+        "Prioritise safety, dignity and appropriate safeguarding."
+      ]
+    ],
+    "outcomes": [
+      "More people connected with suitable support where possible",
+      "Greater awareness of community welfare needs",
+      "Responsible, respectful and documented assistance"
+    ],
+    "participate": [
+      "Volunteer your time and skills",
+      "Support verified charitable requirements",
+      "Help build responsible community partnerships"
+    ],
+    "commitment": "Activities and outcomes will be communicated honestly after verification; proposed services are not represented as completed work.",
+    "cta": "Be a Helping Hand"
   }
 ]
 
